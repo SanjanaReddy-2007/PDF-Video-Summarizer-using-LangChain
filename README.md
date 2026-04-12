@@ -122,16 +122,3 @@ API keys are stored securely using environment variables (`.env`) and are not ex
 
 * LangChain
 * Google Generative AI (Gemini)
-
----
-
-## 📬 Contact
-
-**Sanjana Reddy Are**
-
-* 🔗 LinkedIn: https://www.linkedin.com/in/aresanjanareddy/
-* 💻 GitHub: https://github.com/SanjanaReddy-2007
-
----
-
-⭐ If you found this project useful, consider giving it a star!
